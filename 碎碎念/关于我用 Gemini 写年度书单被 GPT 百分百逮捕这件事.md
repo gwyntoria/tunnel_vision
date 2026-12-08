@@ -6,7 +6,7 @@
 
 这是 GPT 给我的答案：
 
-<img src="./assets/%E5%85%B3%E4%BA%8E%E6%88%91%E7%94%A8%20Gemini%20%E5%86%99%E5%B9%B4%E5%BA%A6%E4%B9%A6%E5%8D%95%E8%A2%AB%20GPT%20%E7%99%BE%E5%88%86%E7%99%BE%E9%80%AE%E6%8D%95%E8%BF%99%E4%BB%B6%E4%BA%8B/2026-ai-style-scores-by-category.webp" alt="GPT 对 2026 年书单各分类的 AI 感评分" width="90%" />
+<img src="./assets/%E5%85%B3%E4%BA%8E%E6%88%91%E7%94%A8%20Gemini%20%E5%86%99%E5%B9%B4%E5%BA%A6%E4%B9%A6%E5%8D%95%E8%A2%AB%20GPT%20%E7%99%BE%E5%88%86%E7%99%BE%E9%80%AE%E6%8D%95%E8%BF%99%E4%BB%B6%E4%BA%8B/2026-ai-style-scores-by-category.png" alt="GPT 对 2026 年书单各分类的 AI 感评分" width="90%" />
 
 **AI 味中等偏高，但个人风格也相当鲜明。**
 
@@ -24,13 +24,13 @@
 
 这一对比彻底坏了，浓度直接从 5.5 升到 6.5。
 
-<img src="./assets/%E5%85%B3%E4%BA%8E%E6%88%91%E7%94%A8%20Gemini%20%E5%86%99%E5%B9%B4%E5%BA%A6%E4%B9%A6%E5%8D%95%E8%A2%AB%20GPT%20%E7%99%BE%E5%88%86%E7%99%BE%E9%80%AE%E6%8D%95%E8%BF%99%E4%BB%B6%E4%BA%8B/annual-ai-style-score-comparison.webp" alt="2022 至 2026 年书单的主观 AI 文风评分对比" width="90%" />
+<img src="./assets/%E5%85%B3%E4%BA%8E%E6%88%91%E7%94%A8%20Gemini%20%E5%86%99%E5%B9%B4%E5%BA%A6%E4%B9%A6%E5%8D%95%E8%A2%AB%20GPT%20%E7%99%BE%E5%88%86%E7%99%BE%E9%80%AE%E6%8D%95%E8%BF%99%E4%BB%B6%E4%BA%8B/annual-ai-style-score-comparison.png" alt="2022 至 2026 年书单的主观 AI 文风评分对比" width="90%" />
 
 并随附了两份统计结果：
 
-<img src="./assets/%E5%85%B3%E4%BA%8E%E6%88%91%E7%94%A8%20Gemini%20%E5%86%99%E5%B9%B4%E5%BA%A6%E4%B9%A6%E5%8D%95%E8%A2%AB%20GPT%20%E7%99%BE%E5%88%86%E7%99%BE%E9%80%AE%E6%8D%95%E8%BF%99%E4%BB%B6%E4%BA%8B/annual-first-person-and-contrast-markers.webp" alt="历年书单中「我」字和对立式标志词的词频对比" width="90%" />
+<img src="./assets/%E5%85%B3%E4%BA%8E%E6%88%91%E7%94%A8%20Gemini%20%E5%86%99%E5%B9%B4%E5%BA%A6%E4%B9%A6%E5%8D%95%E8%A2%AB%20GPT%20%E7%99%BE%E5%88%86%E7%99%BE%E9%80%AE%E6%8D%95%E8%BF%99%E4%BB%B6%E4%BA%8B/annual-first-person-and-contrast-markers.png" alt="历年书单中「我」字和对立式标志词的词频对比" width="90%" />
 
-<img src="./assets/%E5%85%B3%E4%BA%8E%E6%88%91%E7%94%A8%20Gemini%20%E5%86%99%E5%B9%B4%E5%BA%A6%E4%B9%A6%E5%8D%95%E8%A2%AB%20GPT%20%E7%99%BE%E5%88%86%E7%99%BE%E9%80%AE%E6%8D%95%E8%BF%99%E4%BB%B6%E4%BA%8B/annual-writing-statistics.webp" alt="历年书单的篇幅、句长、标点和条目统计" width="90%" />
+<img src="./assets/%E5%85%B3%E4%BA%8E%E6%88%91%E7%94%A8%20Gemini%20%E5%86%99%E5%B9%B4%E5%BA%A6%E4%B9%A6%E5%8D%95%E8%A2%AB%20GPT%20%E7%99%BE%E5%88%86%E7%99%BE%E9%80%AE%E6%8D%95%E8%BF%99%E4%BB%B6%E4%BA%8B/annual-writing-statistics.png" alt="历年书单的篇幅、句长、标点和条目统计" width="90%" />
 
 以及对我过往文章的文风分析总结：
 
@@ -43,7 +43,7 @@
 
 之后是今年书单的文风一致性分析：
 
-<img src="./assets/%E5%85%B3%E4%BA%8E%E6%88%91%E7%94%A8%20Gemini%20%E5%86%99%E5%B9%B4%E5%BA%A6%E4%B9%A6%E5%8D%95%E8%A2%AB%20GPT%20%E7%99%BE%E5%88%86%E7%99%BE%E9%80%AE%E6%8D%95%E8%BF%99%E4%BB%B6%E4%BA%8B/2026-entry-style-consistency.webp" alt="2026 年书单各篇目的文风一致性及判断依据" width="90%" />
+<img src="./assets/%E5%85%B3%E4%BA%8E%E6%88%91%E7%94%A8%20Gemini%20%E5%86%99%E5%B9%B4%E5%BA%A6%E4%B9%A6%E5%8D%95%E8%A2%AB%20GPT%20%E7%99%BE%E5%88%86%E7%99%BE%E9%80%AE%E6%8D%95%E8%BF%99%E4%BB%B6%E4%BA%8B/2026-entry-style-consistency.png" alt="2026 年书单各篇目的文风一致性及判断依据" width="90%" />
 
 只要不是绿色的，都是经过 AI 修改过的。顿感 AI 审查 AI 还是自有一套啊。
 
