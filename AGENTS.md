@@ -1,13 +1,5 @@
-# Repository Guidelines
+# Agents Guidelines
 
-## Image File Path
+## Markdown References and Images
 
-Save note images under `./assets/<filename>/<image-name>.png`, where `<filename>` matches the owning Markdown filename without its `.md` extension. Reference the image from the note with a relative Markdown path.
-
-## References and Footnotes
-
-For Markdown notes with external references:
-
-- Cite sources in the body with numeric footnote markers, for example `[^1]`. Assign numbers by first appearance and reuse the same number for repeated citations of the same source.
-- Add a `## References` section at the end of the note. List references in numeric order as an ordered list, using the form `1. [^1]: Author, [Title](URL), year.`, with a short description when useful.
-- Do not use named footnote markers such as `[^active-object]`.
+When editing Markdown notes that cite external sources or embed images, consult [Markdown references and images](docs/rules/markdown-references-and-images.md).
